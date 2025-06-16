@@ -3,14 +3,6 @@
 This is the code used for the paper **Towards Scalable Age-Grading of Aedes albopictus mosquito using Mid-Infrared Spectroscopy and Machine Learning**
 
 ### Authors
-- Mattia Foti, 
-- Martina Micocci
-- Mauro Pazmiño Betancourth 
-- Ivan Casas Gomez-Uribarri
-- Paola Serini
-- Beniamino Caputo
-- Alessandra della Torre
-- Francesco Baldini
 
 Table of contents
 - [Requirements](#requirements)
