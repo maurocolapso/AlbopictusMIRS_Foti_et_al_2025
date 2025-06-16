@@ -19,43 +19,43 @@ def true_plot_variableimportace(wavenumbers, X, variable_importance, ax=None):
 # create wavenumbers and import absorbances to plot
 wavenumbers = np.linspace(1800, 402, 700)
 df = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/data/lab matrix.dat",
+    "./analysis/data/lab matrix.dat",
     sep="\t",
 )
 X = df.loc[:, "1800":"402"]
 
 # import feature importance
 lab_feature_males = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/lab_feature_males.csv"
+    "./analysis/results/lab_feature_males.csv"
 )
 
 lab_feature_females = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/lab_features_females.csv"
+    "./analysis/results/lab_features_females.csv"
 )
 
 semi_features_females_highres = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/semi_features_females_highres.csv"
+    "./analysis/results/semi_features_females_highres.csv"
 )
 
 semi_features_males_highres = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/semi_features_males_highres.csv"
+    "./analysis/results/semi_features_males_highres.csv"
 )
 
 semi_features_males_mediumhres = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/semi_features_males_mediumres.csv"
+    "./analysis/results/semi_features_males_mediumres.csv"
 )
 
 
 semi_features_females_mediumhres = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/semi_features_females_mediumres.csv"
+    "./analysis/results/semi_features_females_mediumres.csv"
 )
 
 semi_features_females_lowres = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/semi_features_females_lowres.csv"
+    "./analysis/results/semi_features_females_lowres.csv"
 )
 
 semi_features_males_lowres = pd.read_csv(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/results/semi_features_males_lowres.csv"
+    "./analysis/results/semi_features_males_lowres.csv"
 )
 
 
@@ -340,7 +340,7 @@ for ax in fig.get_axes():
     ax.axvspan(xmin=700, xmax=600, alpha=0.1, color="red")
 
 plt.savefig(
-    "/Users/mauropazmino/Documents/University/Albopictus_project/analysis/plots/Mattia_Fig3.png",
+    "./analysis/plots/Fig3.png",
     dpi=300,
     bbox_inches="tight",
 )

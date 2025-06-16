@@ -8,8 +8,8 @@ from training import baseline_gridsearch, dataplotmetl, datasplitting
 
 # from this script I need the dayta to to the boxsplot and the splits
 
-link1 = './redoanalysis/redata/processed/females_lab.csv'
-link2 = './redoanalysis/redata/processed/males_lab.csv'
+link1 = './analysis/data/processed/females_lab.csv'
+link2 = './analysis/data/processed/males_lab.csv'
 
 
 
@@ -18,32 +18,32 @@ results_scaling = baseline_gridsearch(X_train, y_train,1)
 baseline_table = dataplotmetl(results_scaling)
 
 name = 'famales_lab'
-filename = 'redoanalysis/reresults/baseline/baseline_' + name + ".csv"
+filename = 'analysis/results/baseline/baseline_' + name + ".csv"
 
 baseline_table.to_csv(filename, index=False)
 
-X_train.to_csv("./redoanalysis/redata/training_data/X_train_females_lab.csv", index=False)
-X_test.to_csv("./redoanalysis/redata/training_data/X_test_females_lab.csv", index=False)
-y_train.to_csv("./redoanalysis/redata/training_data/y_train_females_lab.csv", index=False)
-y_test.to_csv("./redoanalysis/redata/training_data/y_test_females_lab.csv", index=False)
+X_train.to_csv("./analysis/data/training_data/X_train_females_lab.csv", index=False)
+X_test.to_csv("./analysis/data/training_data/X_test_females_lab.csv", index=False)
+y_train.to_csv("./analysis/data/training_data/y_train_females_lab.csv", index=False)
+y_test.to_csv("./analysis/data/training_data/y_test_females_lab.csv", index=False)
 
 X_train, X_test, y_train, y_test = datasplitting(link2,'lab')
 results_scaling = baseline_gridsearch(X_train, y_train,1)
 baseline_table = dataplotmetl(results_scaling)
 
 name = 'males_lab'
-filename = 'redoanalysis/reresults/baseline/baseline_' + name + ".csv"
+filename = 'analysis/results/baseline/baseline_' + name + ".csv"
 
 baseline_table.to_csv(filename, index=False)
 
-X_train.to_csv("./redoanalysis/redata/training_data/X_train_males_lab.csv", index=False)
-X_test.to_csv("./redoanalysis/redata/training_data/X_test_males_lab.csv", index=False)
-y_train.to_csv("./redoanalysis/redata/training_data/y_train_males_lab.csv", index=False)
-y_test.to_csv("./redoanalysis/redata/training_data/y_test_males_lab.csv", index=False)
+X_train.to_csv("./analysis/data/training_data/X_train_males_lab.csv", index=False)
+X_test.to_csv("./analysis/data/training_data/X_test_males_lab.csv", index=False)
+y_train.to_csv("./analysis/data/training_data/y_train_males_lab.csv", index=False)
+y_test.to_csv("./analysis/data/training_data/y_test_males_lab.csv", index=False)
 
 
 # # import data
-# females_lab = pd.read_csv('./redoanalysis/redata/processed/females_lab.csv')
+# females_lab = pd.read_csv('./analysis/data/processed/females_lab.csv')
 
 # # split features and labels
 # X = lab_females.loc[:,"1800":"402"]

@@ -5,8 +5,8 @@ sys.path.append('./src')
 from process_data import import_labdata, import_semidata, transform_with_conditions
 
 
-link1 = './redoanalysis/redata/lab matrix.dat'
-link2 = './redoanalysis/redata/semi-field matrix.dat'
+link1 = './analysis/data/lab matrix.dat'
+link2 = './analysis/data/semi-field matrix.dat'
 
 females_lab, males_lab = import_labdata(link1)
 females_semi, males_semi = import_semidata(link2)

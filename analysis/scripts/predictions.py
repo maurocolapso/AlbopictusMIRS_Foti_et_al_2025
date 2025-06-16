@@ -10,21 +10,21 @@ from plotting import confusion_plot
 # females
 # semifield
 
-model_females_highres = joblib.load('./redoanalysis/reresults/models/trained_model_females_semi_highres.sav')
+model_females_highres = joblib.load('./analysis/reresults/models/trained_model_females_semi_highres.sav')
 
-model_females_medres = joblib.load('./redoanalysis/reresults/models/trained_model_females_semi_mediumres.sav')
+model_females_medres = joblib.load('./analysis/reresults/models/trained_model_females_semi_mediumres.sav')
 
-model_females_lowres = joblib.load('./redoanalysis/reresults/models/trained_model_females_semi_lowres.sav')
-
-
-link1 = "./redoanalysis/redata/training_data/X_test_females_semi_highres.csv"
-link2 = "./redoanalysis/redata/training_data/X_test_females_semi_mediumres.csv"
-link3 = "./redoanalysis/redata/training_data/X_test_females_semi_lowres.csv"
+model_females_lowres = joblib.load('./analysis/reresults/models/trained_model_females_semi_lowres.sav')
 
 
-link4 = "./redoanalysis/redata/training_data/y_test_females_semi_highres.csv"
-link5 = "./redoanalysis/redata/training_data/y_test_females_semi_mediumres.csv"
-link6 = "./redoanalysis/redata/training_data/y_test_females_semi_lowres.csv"
+link1 = "./analysis/data/training_data/X_test_females_semi_highres.csv"
+link2 = "./analysis/data/training_data/X_test_females_semi_mediumres.csv"
+link3 = "./analysis/data/training_data/X_test_females_semi_lowres.csv"
+
+
+link4 = "./analysis/data/training_data/y_test_females_semi_highres.csv"
+link5 = "./analysis/data/training_data/y_test_females_semi_mediumres.csv"
+link6 = "./analysis/data/training_data/y_test_females_semi_lowres.csv"
 
 
 links_x = [link1, link2, link3]
@@ -42,21 +42,21 @@ for link_x, link_y, model, name in zip(links_x, links_y, models, models_names):
     print(f'Accuracy of {name} is {100*accuracy_score(y_test, y_pred):.2f}')
 
 # males
-model_males_highres = joblib.load('./redoanalysis/reresults/models/trained_model_males_semi_highres.sav')
+model_males_highres = joblib.load('./analysis/reresults/models/trained_model_males_semi_highres.sav')
 
-model_males_medres = joblib.load('./redoanalysis/reresults/models/trained_model_males_semi_mediumres.sav')
+model_males_medres = joblib.load('./analysis/reresults/models/trained_model_males_semi_mediumres.sav')
 
-model_males_lowres = joblib.load('./redoanalysis/reresults/models/trained_model_males_semi_lowres.sav')
-
-
-link1 = "./redoanalysis/redata/training_data/X_test_males_semi_highres.csv"
-link2 = "./redoanalysis/redata/training_data/X_test_males_semi_mediumres.csv"
-link3 = "./redoanalysis/redata/training_data/X_test_males_semi_lowres.csv"
+model_males_lowres = joblib.load('./analysis/reresults/models/trained_model_males_semi_lowres.sav')
 
 
-link7 = "./redoanalysis/redata/training_data/y_test_males_semi_highres.csv"
-link8 = "./redoanalysis/redata/training_data/y_test_males_semi_mediumres.csv"
-link9 = "./redoanalysis/redata/training_data/y_test_males_semi_lowres.csv"
+link1 = "./analysis/data/training_data/X_test_males_semi_highres.csv"
+link2 = "./analysis/data/training_data/X_test_males_semi_mediumres.csv"
+link3 = "./analysis/data/training_data/X_test_males_semi_lowres.csv"
+
+
+link7 = "./analysis/data/training_data/y_test_males_semi_highres.csv"
+link8 = "./analysis/data/training_data/y_test_males_semi_mediumres.csv"
+link9 = "./analysis/data/training_data/y_test_males_semi_lowres.csv"
 
 
 links_x = [link1, link2, link3]
@@ -101,6 +101,6 @@ for letter, ax in zip(letters, fig.get_axes()):
     ax.set_title(letter, fontsize=14, fontweight='bold', loc='left')
 
 
-plt.savefig('redoanalysis/replots/Mattia_Fig2.png',dpi=300, bbox_inches='tight')
+plt.savefig('analysis/replots/Mattia_Fig2.png',dpi=300, bbox_inches='tight')
 
 plt.show()

@@ -1,6 +1,16 @@
-# Development and validation of an innovative approach to assess the age of *Aedes albopictus* adults
+# Towards Scalable Age-Grading of *Aedes albopictus* mosquito using Mid-Infrared Spectroscopy and Machine Learning
 
-This is the code used for the paper XXXXXX
+This is the code used for the paper **Towards Scalable Age-Grading of Aedes albopictus mosquito using Mid-Infrared Spectroscopy and Machine Learning**
+
+### Authors
+- Mattia Foti, 
+- Martina Micocci
+- Mauro Pazmiño Betancourth 
+- Ivan Casas Gomez-Uribarri
+- Paola Serini
+- Beniamino Caputo
+- Alessandra della Torre
+- Francesco Baldini
 
 Table of contents
 - [Requirements](#requirements)
@@ -28,4 +38,3 @@ pip install -r requirements.txt
 
 
 Repository of the paper
-To be updated

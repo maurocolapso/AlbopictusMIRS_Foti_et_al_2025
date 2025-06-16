@@ -9,25 +9,25 @@ sys.path.append('./src')
 
 from training import test_model
 
-baseline_table = pd.read_csv("./redoanalysis/reresults/baseline/baseline_famales_lab.csv")
+baseline_table = pd.read_csv("./analysis/results/baseline/baseline_famales_lab.csv")
 
-X_train = pd.read_csv("./redoanalysis/redata/training_data/X_train_females_lab.csv")
-X_test = pd.read_csv("./redoanalysis/redata/training_data/X_test_females_lab.csv")
-y_train = pd.read_csv("./redoanalysis/redata/training_data/y_train_females_lab.csv")
-y_test = pd.read_csv("./redoanalysis/redata/training_data/y_test_females_lab.csv")
+X_train = pd.read_csv("./analysis/data/training_data/X_train_females_lab.csv")
+X_test = pd.read_csv("./analysis/data/training_data/X_test_females_lab.csv")
+y_train = pd.read_csv("./analysis/data/training_data/y_train_females_lab.csv")
+y_test = pd.read_csv("./analysis/data/training_data/y_test_females_lab.csv")
 
-best_model = joblib.load('./redoanalysis/reresults/models/trained_model_females_lab.sav')
+best_model = joblib.load('./analysis/results/models/trained_model_females_lab.sav')
 
 y_pred, pipe = test_model(X_hd_train=X_train, X_hd_test=X_test, y_hd_train=np.ravel(y_train), best_model=best_model)
 
-baseline_table_males = pd.read_csv("../redoanalysis/reresults/baseline/baseline_males_lab.csv")
+baseline_table_males = pd.read_csv("../analysis/results/baseline/baseline_males_lab.csv")
 
-X_train_males = pd.read_csv("./redoanalysis/redata/training_data/X_train_males_lab.csv")
-X_test_males = pd.read_csv("./redoanalysis/redata/training_data/X_test_males_lab.csv")
-y_train_males = pd.read_csv("./redoanalysis/redata/training_data/y_train_males_lab.csv")
-y_test_males = pd.read_csv("./redoanalysis/redata/training_data/y_test_males_lab.csv")
+X_train_males = pd.read_csv("./analysis/data/training_data/X_train_males_lab.csv")
+X_test_males = pd.read_csv("./analysis/data/training_data/X_test_males_lab.csv")
+y_train_males = pd.read_csv("./analysis/data/training_data/y_train_males_lab.csv")
+y_test_males = pd.read_csv("./analysis/data/training_data/y_test_males_lab.csv")
 
-best_model_males = joblib.load('./redoanalysis/reresults/models/trained_model_males_lab.sav')
+best_model_males = joblib.load('./analysis/results/models/trained_model_males_lab.sav')
 
 y_pred_males, pipe = test_model(X_hd_train=X_train_males, X_hd_test=X_test_males, y_hd_train=np.ravel(y_train_males), best_model=best_model_males)
 
@@ -50,4 +50,4 @@ ax4.set_title("D", loc='left', fontweight='bold', fontsize=14)
 ax.set_ylim(0,1)
 ax2.set_ylim(0,1)
 
-plt.savefig('./redoanalysis/replots/Mattia_Fig1.png', dpi=300, bbox_inches='tight')
+plt.savefig('./analysis/plots/Fig1.png', dpi=300, bbox_inches='tight')

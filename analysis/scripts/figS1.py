@@ -12,11 +12,11 @@ from sklearn.preprocessing import StandardScaler
 
 
 # import data
-df_lab = pd.read_csv('/Users/mauropazmino/Documents/University/Albopictus_project/analysis/data/processed/females_lab.csv')
+df_lab = pd.read_csv('./analysis/data/processed/females_lab.csv')
 X = df_lab.loc[:,'4000':'402']
 y = df_lab.loc[:,'Age']
 
-df_lab_males = pd.read_csv('/Users/mauropazmino/Documents/University/Albopictus_project/analysis/data/processed/males_lab.csv')
+df_lab_males = pd.read_csv('./analysis/data/processed/males_lab.csv')
 X_males = df_lab_males.loc[:,'4000':'402']
 y_males = df_lab_males.loc[:,'Age']
 
