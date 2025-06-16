@@ -3,6 +3,7 @@ import matplotlib.pyplot as plt
 
 
 def confusion_plot(y_test, y_pred, ax=None, **kwargs):
+    """create a confusion matrix using predicted values"""
 
     print(f"Accuracy = {accuracy_score(y_test, y_pred)*100:.2f}%")
 
@@ -18,7 +19,7 @@ def confusion_plot(y_test, y_pred, ax=None, **kwargs):
         ax=ax,
         xticks_rotation=45,
         im_kw={"vmin": 0, "vmax": 1},
-        **kwargs
+        **kwargs,
     )
 
     if ax is None:

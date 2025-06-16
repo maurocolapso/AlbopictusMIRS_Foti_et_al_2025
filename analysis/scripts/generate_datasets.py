@@ -123,18 +123,18 @@ print(males_semi['Age'].value_counts())
 
 # generate datasets
 
-females_lab.to_csv("./redoanalysis/redata/processed/females_lab.csv", index=False)
+females_lab.to_csv("./analysis/data/processed/females_lab.csv", index=False)
 
-males_lab.to_csv("./redoanalysis/redata/processed/males_lab.csv", index=False)
+males_lab.to_csv("./analysis/data/processed/males_lab.csv", index=False)
 
-semi_highres_females.to_csv('./redoanalysis/redata/processed/semi_females_highres.csv',index=False)
+semi_highres_females.to_csv('./analysis/data/processed/semi_females_highres.csv',index=False)
 
-semi_midres_females.to_csv('./redoanalysis/redata/processed/semi_females_midres.csv',index=False)
+semi_midres_females.to_csv('./analysis/data/processed/semi_females_midres.csv',index=False)
 
-semi_lowres_females.to_csv('./redoanalysis/redata/processed/semi_females_lowres.csv',index=False)
+semi_lowres_females.to_csv('./analysis/data/processed/semi_females_lowres.csv',index=False)
 
-semi_highres_males.to_csv('./redoanalysis/redata/processed/semi_males_highres.csv',index=False)
+semi_highres_males.to_csv('./analysis/data/processed/semi_males_highres.csv',index=False)
 
-semi_midres_males.to_csv('./redoanalysis/redata/processed/semi_males_midres.csv',index=False)
+semi_midres_males.to_csv('./analysis/data/processed/semi_males_midres.csv',index=False)
 
-semi_lowres_males.to_csv('./redoanalysis/redata/processed/semi_males_lowres.csv',index=False)
+semi_lowres_males.to_csv('./analysis/data/processed/semi_males_lowres.csv',index=False)
