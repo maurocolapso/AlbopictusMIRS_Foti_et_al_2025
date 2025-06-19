@@ -20,13 +20,3 @@ python3 -m venv .venv
 ```python
 pip install -r requirements.txt
 ```
-
-
-## Repeating published analysis
-
-- Import data from the following repository
-
-- Two datasets
-
-
-Repository of the paper
